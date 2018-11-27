@@ -13,8 +13,3 @@ Welcome to the 2018-2-OSS-E7 wiki!
 이름: 김승현, 학번: 2017314941, 이메일주소: styx2323@naver.com
 
 이름: 정건,   학번: 2017310999, 이메일주소: fjaoief@gmail.com
-
-
-https://oss599767160.wordpress.com/
-실습시 이슈:
-pem 파일로 ssh 연결시 에러 발생
