@@ -16,5 +16,5 @@ Welcome to the 2018-2-OSS-E7 wiki!
 
 
 https://oss599767160.wordpress.com/
-
+실습시 이슈:
 pem 파일로 ssh 연결시 에러 발생
