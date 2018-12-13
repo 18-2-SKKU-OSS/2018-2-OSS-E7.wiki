@@ -1,0 +1,1 @@
+12/13 Pull Request가 accepted 되었습니다.
